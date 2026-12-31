@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "한주말씀",
+    "slug": "hanju-malsseum",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "bundleIdentifier": "com.hanjumalsseum.bible",
+      "supportsTablet": true,
+      "infoPlist": {
+        "CFBundleDevelopmentRegion": "ko",
+        "ITSAppUsesNonExemptEncryption": false,
+        "RCTAsyncStorageExcludeFromBackup": false
+      }
+    },
+    "android": {
+      "package": "com.hanjumalsseum.bible",
+      "adaptiveIcon": {
+        "backgroundColor": "#A8141F",
+        "foregroundImage": "./assets/icon-foreground.png",
+        "monochromeImage": "./assets/icon-foreground.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": { "favicon": "./assets/favicon.png", "bundler": "metro", "output": "single" },
+    "plugins": [
+      "expo-font",
+      "expo-notifications",
+      [
+        "expo-splash-screen",
+        { "image": "./assets/icon-foreground.png", "imageWidth": 220, "backgroundColor": "#A8141F" }
+      ]
+    ]
+  }
+}
